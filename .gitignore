@@ -1,0 +1,11 @@
+
+.env
+node_modules
+.DS_Store
+*.log
+.claude/
+agent-sessions/
+scaffold.sh
+upload.sh
+README_SUBMISSION.md
+graph.json.test

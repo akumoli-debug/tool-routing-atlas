@@ -1,0 +1,23 @@
+{
+  "name": "agent-dependency-atlas",
+  "description": "Interactive dependency atlas for tool-calling agents.",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "bun src/fetch.ts",
+    "extract": "bun src/extract.ts",
+    "candidates": "bun src/candidates.ts",
+    "classify": "bun src/classify.ts",
+    "render": "bun src/render.ts",
+    "pipeline": "bun src/fetch.ts && bun src/extract.ts && bun src/candidates.ts && bun src/classify.ts && bun src/render.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.87",
+    "@composio/core": "^0.8.0",
+    "dotenv": "^17.4.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10",
+    "@types/bun": "^1.3.11"
+  }
+}
